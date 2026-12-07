@@ -1,14 +1,14 @@
 {
-  "id": "/",
-  "name": "Koperasi Monsa Sejahtera",
+  "id": "./",
+  "name": "KPRI Monsa Sejahtera",
   "short_name": "Monsa KSP",
-  "description": "Aplikasi Manajemen Simpan Pinjam, Angsuran, Buku Kas, dan SHU Koperasi Monsa Sejahtera.",
+  "description": "Aplikasi Manajemen Simpan Pinjam, Angsuran, Buku Kas, dan SHU KPRI Monsa Sejahtera.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "theme_color": "#0F766E",
-  "background_color": "#F6F8FA",
+  "theme_color": "#217346",
+  "background_color": "#217346",
   "lang": "id-ID",
   "icons": [
     {
